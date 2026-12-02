@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# VitePress build & cache
+.vitepress/cache/
+.vitepress/dist/
+
+# IDE & Editors
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs & local env
+*.log
+npm-debug.log*
+.env
+.env.local
+.env.*.local

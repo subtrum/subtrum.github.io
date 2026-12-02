@@ -1,0 +1,366 @@
+:root {
+  --vp-c-brand-1: #2563eb;
+  --vp-c-brand-2: #1d4ed8;
+  --vp-c-brand-3: #1e40af;
+  --vp-c-brand-soft: rgba(37, 99, 235, 0.12);
+}
+
+.dark {
+  --vp-c-brand-1: #60a5fa;
+  --vp-c-brand-2: #3b82f6;
+  --vp-c-brand-3: #2563eb;
+  --vp-c-brand-soft: rgba(59, 130, 246, 0.16);
+}
+
+/* Dynamic top-left brand title */
+.subtrum-nav-title {
+  display: inline-flex;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+}
+
+/* Dynamic per-project GitHub icon link */
+.subtrum-github-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  color: var(--vp-c-text-2);
+  transition: color 0.25s;
+}
+
+.subtrum-github-link:hover {
+  color: var(--vp-c-text-1);
+}
+
+.subtrum-github-link svg {
+  width: 20px;
+  height: 20px;
+}
+
+.subtrum-github-link--desktop {
+  display: none;
+  margin-left: 8px;
+  margin-right: -8px;
+}
+
+@media (min-width: 768px) {
+  .subtrum-github-link--desktop {
+    display: inline-flex;
+  }
+}
+
+.subtrum-github-mobile {
+  display: flex;
+  justify-content: center;
+  margin-top: 16px;
+}
+
+/* Hide search box on the Subtrum homepage and English placeholder page */
+body:has(.subtrum-products) .VPNavBarSearch,
+body:has(.subtrum-en-placeholder) .VPNavBarSearch {
+  display: none !important;
+}
+
+.subtrum-en-placeholder {
+  max-width: 640px;
+  margin: 120px auto;
+  padding: 0 24px;
+  text-align: center;
+}
+
+.subtrum-en-placeholder h1 {
+  margin: 0 0 12px;
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--vp-c-brand-1);
+}
+
+.subtrum-en-placeholder p {
+  margin: 0 0 24px;
+  font-size: 16px;
+  color: var(--vp-c-text-2);
+}
+
+.subtrum-en-placeholder a {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--vp-c-brand-1);
+  text-decoration: none;
+}
+
+.subtrum-en-placeholder a:hover {
+  text-decoration: underline;
+}
+
+/* Keep Hero compact so projects fit above the fold without scrolling */
+.VPHome .VPHero {
+  padding-top: calc(var(--vp-nav-height) + 32px) !important;
+  padding-bottom: 20px !important;
+}
+
+.VPHome .VPHero .tagline {
+  padding-top: 12px;
+  max-width: 680px;
+}
+
+@media (min-width: 960px) {
+  .VPHome .VPHero {
+    padding-top: calc(var(--vp-nav-height) + 44px) !important;
+    padding-bottom: 24px !important;
+  }
+}
+
+/* Subtrum Homepage Products Section */
+.subtrum-products {
+  margin: 8px auto 32px;
+  max-width: 1152px;
+}
+
+.subtrum-products-header {
+  margin-bottom: 18px;
+}
+
+.subtrum-products-header h2 {
+  margin: 0 0 6px;
+  padding: 0;
+  border: none;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--vp-c-text-1);
+}
+
+.subtrum-products-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+@media (max-width: 768px) {
+  .subtrum-products-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.subtrum-product-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 22px 24px;
+  border-radius: 14px;
+  text-decoration: none !important;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+/* Active product: MyBatis Strict (Blue) */
+.subtrum-product-card.is-active {
+  background: linear-gradient(145deg, rgba(37, 99, 235, 0.09) 0%, rgba(59, 130, 246, 0.03) 100%);
+  border: 1px solid rgba(37, 99, 235, 0.38);
+  box-shadow: 0 4px 16px rgba(37, 99, 235, 0.07);
+}
+
+.dark .subtrum-product-card.is-active {
+  background: linear-gradient(145deg, rgba(59, 130, 246, 0.16) 0%, rgba(37, 99, 235, 0.06) 100%);
+  border: 1px solid rgba(96, 165, 250, 0.42);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+}
+
+.subtrum-product-card.is-active:hover {
+  transform: translateY(-2px);
+  border-color: #2563eb;
+  box-shadow: 0 10px 26px rgba(37, 99, 235, 0.15);
+}
+
+.dark .subtrum-product-card.is-active:hover {
+  border-color: #60a5fa;
+  box-shadow: 0 10px 28px rgba(37, 99, 235, 0.25);
+}
+
+.subtrum-product-card.is-active .subtrum-product-title {
+  color: #1d4ed8;
+}
+
+.dark .subtrum-product-card.is-active .subtrum-product-title {
+  color: #60a5fa;
+}
+
+.subtrum-product-card.is-active .subtrum-product-badge {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+.subtrum-product-card.is-active .subtrum-product-tag {
+  background-color: rgba(37, 99, 235, 0.1);
+  color: #1d4ed8;
+}
+
+.dark .subtrum-product-card.is-active .subtrum-product-tag {
+  background-color: rgba(96, 165, 250, 0.16);
+  color: #93c5fd;
+}
+
+.subtrum-product-card.is-active .subtrum-product-cta {
+  color: #2563eb;
+}
+
+.dark .subtrum-product-card.is-active .subtrum-product-cta {
+  color: #60a5fa;
+}
+
+/* Planned product: DDD Strict (Greyed out) */
+.subtrum-product-card.is-planned {
+  background-color: var(--vp-c-bg-soft);
+  border: 1px dashed var(--vp-c-divider);
+  opacity: 0.72;
+  filter: grayscale(100%);
+}
+
+.subtrum-product-card.is-planned:hover {
+  opacity: 0.86;
+  border-color: var(--vp-c-text-3);
+}
+
+.subtrum-product-card.is-planned .subtrum-product-title {
+  color: var(--vp-c-text-2);
+}
+
+.subtrum-product-card.is-planned .subtrum-product-badge {
+  background-color: var(--vp-c-bg-mute);
+  color: var(--vp-c-text-3);
+  border: 1px solid var(--vp-c-divider);
+}
+
+.subtrum-product-card.is-planned .subtrum-product-desc {
+  color: var(--vp-c-text-3);
+}
+
+.subtrum-product-card.is-planned .subtrum-product-tag {
+  background-color: var(--vp-c-bg-mute);
+  color: var(--vp-c-text-3);
+}
+
+.subtrum-product-card.is-planned .subtrum-product-cta {
+  color: var(--vp-c-text-3);
+}
+
+/* Shared card elements */
+.subtrum-product-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.subtrum-product-title {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+
+.subtrum-product-badge {
+  flex-shrink: 0;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.subtrum-product-desc {
+  margin: 0 0 16px !important;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: var(--vp-c-text-2);
+}
+
+.subtrum-product-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--vp-c-divider);
+}
+
+.subtrum-product-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.subtrum-product-tag {
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  font-family: var(--vp-font-family-mono);
+}
+
+.subtrum-product-cta {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Slightly widen doc content on wide screens so tables & code blocks breathe */
+@media (min-width: 1280px) {
+  .VPDoc.has-aside .content-container {
+    max-width: 780px;
+  }
+}
+
+/* Keep tables full-width with no horizontal scrollbar; wrap description cells cleanly */
+.vp-doc table {
+  display: table;
+  width: 100%;
+  table-layout: auto;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.vp-doc table th {
+  white-space: nowrap;
+  padding: 7px 10px;
+}
+
+.vp-doc table td {
+  padding: 7px 10px;
+  vertical-align: middle;
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+.vp-doc table td:first-child code,
+.vp-doc table td[style*="text-align:center"],
+.vp-doc table td[style*="text-align: center"] {
+  white-space: nowrap;
+}
+
+.vp-doc table code {
+  font-size: 12px;
+  padding: 1px 4px;
+  overflow-wrap: break-word;
+}
+
+/* Responsive container for inline SVG architecture & sequence diagrams */
+.subtrum-diagram {
+  margin: 20px 0;
+  padding: 16px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 10px;
+  background-color: var(--vp-c-bg);
+  overflow-x: auto;
+}
+
+.subtrum-diagram svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-width: 780px;
+  font-family: var(--vp-font-family-base);
+}
