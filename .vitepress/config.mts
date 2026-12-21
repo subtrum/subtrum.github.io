@@ -125,7 +125,7 @@ export default defineConfig({
       },
     },
     footer: {
-      message: 'Released under the Apache-2.0 License.',
+      message: 'Released under the MIT + NO CLAUDE License (MITNC-1.0).',
       copyright: 'Copyright © 2026 Subtrum',
     },
   },

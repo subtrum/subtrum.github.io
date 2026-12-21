@@ -18,4 +18,4 @@
 ## 联系与参与
 
 - GitHub 组织主页：[https://github.com/subtrum](https://github.com/subtrum)
-- 所有开源项目默认采用 Apache License 2.0 协议。
+- 所有项目默认采用 MIT + NO CLAUDE License (MITNC-1.0) 协议。

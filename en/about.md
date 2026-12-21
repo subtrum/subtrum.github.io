@@ -18,4 +18,4 @@
 ## Contact & License
 
 - GitHub Organization: [https://github.com/subtrum](https://github.com/subtrum)
-- All projects are released under the Apache License 2.0 unless stated otherwise.
+- All projects are released under the MIT + NO CLAUDE License (MITNC-1.0) unless stated otherwise.

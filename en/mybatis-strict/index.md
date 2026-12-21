@@ -11,7 +11,7 @@ Adopting `mybatis-strict` means accepting hard guardrails. Key checks are always
 - **Runtime Baseline**: JDK 17+ / MyBatis 3.6
 - **Integration**: Spring Boot 3.5 / 4.2 Starters recommended
 - **Database Support**: CI covers **MySQL 8.4** and **PostgreSQL 17**; **OceanBase 4.3.5** (MySQL mode) is verified separately, other wire-compatible engines reuse the matching dialect, and **H2** is supported for local unit tests
-- **License**: Apache License 2.0
+- **License**: MIT + NO CLAUDE License (MITNC-1.0)
 - **Repository & Links**: [GitHub Source](https://github.com/subtrum/mybatis-strict) · [Sample Project](https://github.com/subtrum/mybatis-strict/tree/main/mybatis-strict-sample) · [Changelog](https://github.com/subtrum/mybatis-strict/blob/main/CHANGELOG.md) · [Issues](https://github.com/subtrum/mybatis-strict/issues)
 
 ## Where the Strictness Lives

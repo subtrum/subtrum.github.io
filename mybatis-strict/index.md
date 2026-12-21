@@ -11,7 +11,7 @@
 - **运行基线**：JDK 17+ / MyBatis 3.6
 - **集成方式**：推荐 Spring Boot 3.5 / 4.2 Starter
 - **数据库支持**：CI 基线覆盖 **MySQL 8.4** 与 **PostgreSQL 17**；**OceanBase 4.3.5**（MySQL 模式）已实测通过，其他协议兼容数据库可复用对应方言，本地单测支持 **H2**
-- **开源协议**：Apache License 2.0
+- **开源协议**：MIT + NO CLAUDE License (MITNC-1.0)
 - **仓库与入口**：[GitHub 源码](https://github.com/subtrum/mybatis-strict) · [完整示例工程](https://github.com/subtrum/mybatis-strict/tree/main/mybatis-strict-sample) · [更新日志](https://github.com/subtrum/mybatis-strict/blob/main/CHANGELOG.md) · [问题反馈](https://github.com/subtrum/mybatis-strict/issues)
 
 ## 严格在哪里

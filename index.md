@@ -23,7 +23,7 @@ hero:
         <div class="subtrum-product-tags">
           <span class="subtrum-product-tag">Java 17+</span>
           <span class="subtrum-product-tag">MyBatis 3.6</span>
-          <span class="subtrum-product-tag">Apache-2.0</span>
+          <span class="subtrum-product-tag">MITNC-1.0</span>
         </div>
         <span class="subtrum-product-cta">进入文档 →</span>
       </div>
